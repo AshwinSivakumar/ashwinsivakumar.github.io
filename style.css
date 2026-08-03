@@ -65,11 +65,13 @@ a:focus {
 }
 
 .headshot {
-  display: block;
-  width: 220px;
-  max-width: 60%;
-  height: auto;
-  margin-top: 1rem;
+  float: right;
+  width: 180px;
+  height: 220px;
+  object-fit: cover;
+  object-position: center 20%;
+  margin: 0.25rem 0 1rem 1.5rem;
+  border-radius: 4px;
 }
 
 footer {
