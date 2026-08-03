@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jordan Avery — Academic Portfolio</title>
+<meta name="description" content="Jordan Avery, PhD Candidate — research, publications, and CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="mark" href="#top" aria-label="Home">
+      <span class="mark-seal" aria-hidden="true">JA</span>
+      <span class="mark-name">Jordan Avery</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav">
+      <a href="#about" data-nav>About</a>
+      <a href="#research" data-nav>Research</a>
+      <a href="#publications" data-nav>Publications</a>
+      <a href="#cv" data-nav>CV</a>
+      <a href="#teaching" data-nav>Teaching</a>
+      <a href="#contact" data-nav>Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">PhD Candidate · Department of Cognitive Science · University Name</p>
+      <h1>Jordan Avery</h1>
+      <p class="hero-thesis">I study how people build and revise mental models of systems they cannot fully see — from causal reasoning in the lab to trust in algorithmic tools.</p>
+      <p class="status-line"><span class="status-dot" aria-hidden="true"></span> Currently: writing a dissertation on inference under uncertainty · advised by Prof. First Last</p>
+      <div class="hero-links">
+        <a class="btn btn-primary" href="#publications">Read the work</a>
+        <a class="btn btn-ghost" href="cv.pdf">Download CV (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about" data-reveal>
+    <div class="section-inner">
+      <p class="running-head">01 — About</p>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I am a fifth-year PhD candidate working at the intersection of cognitive science and human-computer interaction.<sup class="fn-ref" data-fn="1" tabindex="0" role="button" aria-label="Footnote 1">1</sup> My dissertation asks how people form beliefs about systems whose internal workings are hidden from them — statistical models, bureaucracies, other minds — and how those beliefs shift when the systems fail.</p>
+          <p>Before starting my PhD I worked as a research assistant in the Decision Lab at Prior University,<sup class="fn-ref" data-fn="2" tabindex="0" role="button" aria-label="Footnote 2">2</sup> where I first became interested in the gap between how models are built and how they are understood by the people who rely on them. That gap is still what gets me out of bed.</p>
+          <p>Outside the lab I TA for the department's research methods sequence, write occasionally about open science practices, and am (slowly) learning to sail.</p>
+        </div>
+        <aside class="fn-panel" id="fnPanel" aria-label="Footnotes">
+          <p class="fn-panel-title">Notes</p>
+          <ol>
+            <li id="fn-1"><span class="fn-num">1</span> Formally advised by the Departments of Psychology and Computer Science; my committee spans both.</li>
+            <li id="fn-2"><span class="fn-num">2</span> PI: Prof. Alex Rivera. Work from this period appears as Avery &amp; Rivera, 2021, below.</li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESEARCH ============ -->
+  <section class="section" id="research" data-reveal>
+    <div class="section-inner">
+      <p class="running-head">02 — Research Interests</p>
+      <div class="interest-grid">
+        <article class="interest-card">
+          <p class="interest-index">i</p>
+          <h3>Causal &amp; probabilistic reasoning</h3>
+          <p>How people infer hidden causal structure from sparse, noisy evidence, and where those inferences depart from normative models.</p>
+        </article>
+        <article class="interest-card">
+          <p class="interest-index">ii</p>
+          <h3>Trust in algorithmic systems</h3>
+          <p>What makes an automated recommendation feel earned versus arbitrary, and how explanation design shifts that judgment.</p>
+        </article>
+        <article class="interest-card">
+          <p class="interest-index">iii</p>
+          <h3>Computational cognitive modeling</h3>
+          <p>Bayesian and reinforcement-learning models as tools for making informal theories of mind precise enough to fail.</p>
+        </article>
+        <article class="interest-card">
+          <p class="interest-index">iv</p>
+          <h3>Open &amp; reproducible methods</h3>
+          <p>Preregistration, power analysis, and tooling that make behavioral research easier to trust and to build on.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PUBLICATIONS ============ -->
+  <section class="section" id="publications" data-reveal>
+    <div class="section-inner">
+      <p class="running-head">03 — Publications</p>
+      <div class="pub-filters" role="group" aria-label="Filter publications by type">
+        <button class="filter-btn is-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="journal">Journal</button>
+        <button class="filter-btn" data-filter="conference">Conference</button>
+        <button class="filter-btn" data-filter="preprint">Preprint</button>
+      </div>
+
+      <ol class="pub-list">
+        <li class="pub-entry" data-type="journal">
+          <span class="pub-num">01</span>
+          <div class="pub-body">
+            <p class="pub-title">Revising causal models under partial observability</p>
+            <p class="pub-meta">Avery, J., &amp; Last, F. (2025). <em>Journal of Cognitive Science</em>, 48(3), 210–234.</p>
+            <div class="pub-links">
+              <a href="#">PDF</a><a href="#">DOI</a><a href="#">Code</a>
+            </div>
+          </div>
+        </li>
+        <li class="pub-entry" data-type="conference">
+          <span class="pub-num">02</span>
+          <div class="pub-body">
+            <p class="pub-title">Explanation format shapes trust more than explanation accuracy</p>
+            <p class="pub-meta">Avery, J., Rivera, A., &amp; Chen, M. (2024). <em>Proceedings of CogSci 2024</em>, 1102–1108.</p>
+            <div class="pub-links">
+              <a href="#">PDF</a><a href="#">DOI</a>
+            </div>
+          </div>
+        </li>
+        <li class="pub-entry" data-type="preprint">
+          <span class="pub-num">03</span>
+          <div class="pub-body">
+            <p class="pub-title">A benchmark for hidden-structure inference in humans and models</p>
+            <p class="pub-meta">Avery, J., &amp; Last, F. (2024). <em>PsyArXiv preprint</em>.</p>
+            <div class="pub-links">
+              <a href="#">Preprint</a><a href="#">Data</a>
+            </div>
+          </div>
+        </li>
+        <li class="pub-entry" data-type="journal">
+          <span class="pub-num">04</span>
+          <div class="pub-body">
+            <p class="pub-title">Rivera, A., &amp; Avery, J. (2021). Belief updating in ambiguous feedback environments. <em>Psychological Review</em>, 128(4), 601–620.</p>
+            <p class="pub-meta">Contribution: study design, data collection, analysis.</p>
+            <div class="pub-links">
+              <a href="#">PDF</a><a href="#">DOI</a>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ CV / TIMELINE ============ -->
+  <section class="section" id="cv" data-reveal>
+    <div class="section-inner">
+      <p class="running-head">04 — Education &amp; Experience</p>
+      <ol class="timeline">
+        <li>
+          <span class="timeline-year">2021–2026</span>
+          <div class="timeline-body">
+            <h3>PhD, Cognitive Science</h3>
+            <p>University Name · Advisor: Prof. First Last · Dissertation: <em>Inference Under Uncertainty in Human and Machine Reasoners</em></p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-year">2019–2021</span>
+          <div class="timeline-body">
+            <h3>Research Assistant, Decision Lab</h3>
+            <p>Prior University · PI: Prof. Alex Rivera</p>
+          </div>
+        </li>
+        <li>
+          <span class="timeline-year">2015–2019</span>
+          <div class="timeline-body">
+            <h3>BSc, Psychology &amp; Computer Science</h3>
+            <p>Undergrad University Name · Honors thesis on category learning</p>
+          </div>
+        </li>
+      </ol>
+      <a class="btn btn-ghost cv-download" href="cv.pdf">Download full CV (PDF)</a>
+    </div>
+  </section>
+
+  <!-- ============ TEACHING ============ -->
+  <section class="section" id="teaching" data-reveal>
+    <div class="section-inner">
+      <p class="running-head">05 — Teaching</p>
+      <ul class="teaching-list">
+        <li>
+          <p class="teaching-role">Teaching Assistant — Research Methods in Cognitive Science</p>
+          <p class="teaching-meta">University Name · 2023, 2024, 2025</p>
+        </li>
+        <li>
+          <p class="teaching-role">Teaching Assistant — Introduction to Bayesian Statistics</p>
+          <p class="teaching-meta">University Name · 2022, 2023</p>
+        </li>
+        <li>
+          <p class="teaching-role">Guest Lecturer — Algorithmic Trust and Explanation</p>
+          <p class="teaching-meta">University Name, HCI Seminar · 2024</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact" data-reveal>
+    <div class="section-inner">
+      <p class="running-head">06 — Contact</p>
+      <div class="contact-grid">
+        <p class="contact-lead">Best reached by email — I'm slow on everything else.</p>
+        <ul class="contact-links">
+          <li><a href="mailto:jordan.avery@university.edu">jordan.avery@university.edu</a></li>
+          <li><a href="#">Google Scholar</a></li>
+          <li><a href="#">ORCID</a></li>
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">CV (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span class="mark-seal small" aria-hidden="true">JA</span>
+    <p>Jordan Avery · Department of Cognitive Science · Last updated <time datetime="2026-08">August 2026</time></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
