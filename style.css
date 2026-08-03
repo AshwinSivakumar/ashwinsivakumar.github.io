@@ -78,6 +78,11 @@ footer {
   color: #666;
 }
 
+.headshot {
+  float: right;
+  margin-left: 1.5rem; /* space between image and wrapping text */
+}
+
 @media (max-width: 480px) {
   body {
     margin: 2rem auto;
