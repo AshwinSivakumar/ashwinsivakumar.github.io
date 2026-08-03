@@ -85,6 +85,23 @@ footer {
   margin-left: 1.5rem; /* space between image and wrapping text */
 }
 
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.social-icons .icon {
+  width: 22px;
+  height: 22px;
+  fill: #555;
+  transition: fill 0.15s ease;
+}
+
+.social-icons a:hover .icon {
+  fill: #111;
+}
+
 @media (max-width: 480px) {
   body {
     margin: 2rem auto;
